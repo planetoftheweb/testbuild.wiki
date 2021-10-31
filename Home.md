@@ -1,4 +1,4 @@
-Welcome to <p>the</p> testbuild wiki!
+Welcome to <p>the</p> <strong>testbuild</strong> wiki!
 
 - [ ] Check
 - [x] Check
